@@ -72,3 +72,9 @@ The dashboard highlights three notable findings:
 
 - `Maven_Market_Report.pbix` – Power BI report file.
 - `Maven_Market_Report.pdf` – PDF export of the dashboard.
+
+## Acknowledgements
+
+This project was completed as a bonus project at the end of the [Microsoft Power BI Desktop for Business Intelligence course by Maven Analytics](https://www.udemy.com/course/microsoft-power-bi-up-running-with-power-bi-desktop/).
+
+The project uses the Maven Market grocery retail dataset provided as part of the course materials.
